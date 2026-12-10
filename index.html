@@ -23,22 +23,23 @@
       object-position: center top;
       border-radius: inherit;
     }
-/* LinkedIn e GitHub com a mesma cor */
-    .social-button {
-      background: #0077b5 !important;
-      color: #ffffff !important;
-      border: 1px solid #0077b5 !important;
-      text-decoration: none;
-      transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
-    }
 
-    .social-button:hover,
-    .social-button:focus {
-      background: #0077b5 !important;
-      color: #ffffff !important;
-      border-color: #005f8d !important;
-      transform: translateY(-2px);
-    }
+    /* Botões Enviar e-mail, LinkedIn e GitHub no azul degradê original do site */
+.contact-actions .button,
+.contact-actions .primary,
+.contact-actions .secondary,
+.contact-actions .social-button {
+  background: linear-gradient(135deg, #1688ff, #0066dc) !important;
+  color: #ffffff !important;
+  border: none !important;
+  box-shadow: 0 10px 25px rgba(0, 126, 255, 0.25) !important;
+}
+
+.contact-actions .button:hover,
+.contact-actions .social-button:hover {
+  background: linear-gradient(135deg, #218cff, #0058c0) !important;
+  transform: translateY(-2px);
+}
    
    /* Foto com acabamento integrado ao design */
     .about-image .image-placeholder {
