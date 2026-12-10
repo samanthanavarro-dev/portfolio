@@ -155,8 +155,31 @@ align-items:center;
     padding: 20px;
   }
 }
-    .project-four {
+    /* Mantém os cards no tamanho original (3 colunas no computador) */
+.projects {
+  grid-template-columns: repeat(3, 1fr) !important;
+}
+
+@media (max-width: 900px) {
+  .projects {
+    grid-template-columns: 1fr 1fr !important;
+  }
+}
+
+@media (max-width: 620px) {
+  .projects {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Cor azul e tamanho do quadrado do Projeto 04 */
+.project-four {
   background: linear-gradient(135deg, #091f3a, #1b76d1) !important;
+  height: 175px;
+  display: grid;
+  place-items: center;
+  color: rgba(255, 255, 255, 0.85);
+  font: 700 45px 'Space Grotesk', sans-serif;
 }
   </style>
 </head>
