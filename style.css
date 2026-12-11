@@ -288,13 +288,23 @@ a {
   margin-top: 20px;
 }
 
-.pill-row span,
-.tags span {
+/* Mantém o tamanho grande na seção Sobre mim */
+.pill-row span {
   background: #eaf3ff;
   color: #1269bd;
   border-radius: 30px;
   padding: 19px 30px;
   font-size: 17px;
+  font-weight: 600;
+}
+
+/* Aumenta um pouco as etiquetas da seção Projetos */
+.tags span {
+  background: #eaf3ff;
+  color: #1269bd;
+  border-radius: 20px;
+  padding: 10px 16px;
+  font-size: 14px;
   font-weight: 600;
 }
 
