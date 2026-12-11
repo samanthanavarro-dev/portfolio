@@ -636,11 +636,10 @@ flex-wrap: wrap;
 color: #fff;
 font-family: 'Space Grotesk', sans-serif;
 }
-
 .contact-actions .contact-btn {
-  background-color: #2563eb; /* Fundo azul */
-  color: #ffffff;            /* Texto branco */
-  border: 1px solid #2563eb; /* Borda azul */
+  background-color: #0b2545 !important; /* Azul escuro */
+  color: #ffffff !important;            /* Texto branco */
+  border: 1px solid #0b2545 !important;
   padding: 12px 24px;
   border-radius: 10px;
   text-decoration: none;
@@ -652,10 +651,11 @@ font-family: 'Space Grotesk', sans-serif;
 }
 
 .contact-actions .contact-btn:hover {
-  background-color: #1d4ed8; /* Azul mais escuro ao passar o mouse */
-  border-color: #1d4ed8;
+  background-color: #133c6e !important; /* Azul escuro um pouco mais claro ao passar o mouse */
+  border-color: #133c6e !important;
   transform: translateY(-2px);
 }
+
 /* =========================================
 ANIMAÇÃO REVEAL
 ========================================= */
