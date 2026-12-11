@@ -179,13 +179,25 @@ line-height: 1.7;
   font: 700 45px 'Space Grotesk', sans-serif;
 }
   /* Botão Enviar e-mail no azul original */
-.contact-actions .primary {
-  background: linear-gradient(135deg, #1688ff, #0066dc) !important;
+
+    /* Deixa TODOS os botões de contato (primary e secondary) em azul escuro */
+.contact-actions a,
+.contact-actions .primary,
+.contact-actions .secondary {
+  background: #0b2545 !important; /* Azul escuro (pode trocar por var(--navy) se preferir) */
   color: #ffffff !important;
-  border: none !important;
-  box-shadow: 0 10px 25px rgba(0, 126, 255, 0.25) !important;
+  border: 1px solid #0b2545 !important;
+  box-shadow: 0 10px 25px rgba(11, 37, 69, 0.25) !important;
 }
 
+/* Efeito ao passar o mouse por cima */
+.contact-actions a:hover,
+.contact-actions .primary:hover,
+.contact-actions .secondary:hover {
+  background: #133c6e !important; /* Azul escuro levemente mais claro no hover */
+  border-color: #133c6e !important;
+  transform: translateY(-2px);
+}
 /* Tags de tecnologias nos projetos (Azul original) */
 .tags span {
   background: #eaf3ff !important;
