@@ -115,7 +115,7 @@ a {
   color: white;
   overflow: hidden;
   background: linear-gradient(90deg, rgba(3, 16, 30, 0.97) 0%, rgba(3, 16, 30, 0.90) 43%, rgba(3, 16, 30, 0.42) 100%),
-    url("https://unsplash.com") center/cover;
+  url("https://unsplash.com") center/cover;
 }
 
 .hero:after {
@@ -599,7 +599,7 @@ a {
   background: #e8f3ff;
   border: 1px solid #dce8f4;
 
-  border-radius: 22px;
+border-radius: 22px;
 padding: 45px;
 display: flex;
 justify-content: space-between;
