@@ -617,29 +617,21 @@ flex-wrap: wrap;
 gap: 10px;
 min-width: 260px;
 }
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  min-width: 260px;
+}
+
+/* Deixa TODOS os botões de contato em azul escuro */
+.contact-actions a,
+.contact-actions .primary,
 .contact-actions .secondary {
-color: var(--navy);
-}
-.footer {
-background: #04101e;
-color: #b6c6d8;
-padding: 25px 0;
-font-size: 13px;
-}
-.footer-inner {
-display: flex;
-justify-content: space-between;
-gap: 20px;
-flex-wrap: wrap;
-}
-.footer strong {
-color: #fff;
-font-family: 'Space Grotesk', sans-serif;
-}
-.contact-actions .contact-btn {
-  background-color: #0b2545 !important; /* Azul escuro */
-  color: #ffffff !important;            /* Texto branco */
+  background: #0b2545 !important; /* Azul escuro */
+  color: #ffffff !important;      /* Texto branco */
   border: 1px solid #0b2545 !important;
+  box-shadow: 0 10px 25px rgba(11, 37, 69, 0.25) !important;
   padding: 12px 24px;
   border-radius: 10px;
   text-decoration: none;
@@ -650,10 +642,30 @@ font-family: 'Space Grotesk', sans-serif;
   transition: all 0.3s ease;
 }
 
-.contact-actions .contact-btn:hover {
-  background-color: #133c6e !important; /* Azul escuro um pouco mais claro ao passar o mouse */
+/* Efeito ao passar o mouse por cima */
+.contact-actions a:hover,
+.contact-actions .primary:hover,
+.contact-actions .secondary:hover {
+  background: #133c6e !important; /* Azul escuro levemente mais claro no hover */
   border-color: #133c6e !important;
   transform: translateY(-2px);
+}
+
+.footer {
+  background: #04101e;
+  color: #b6c6d8;
+  padding: 25px 0;
+  font-size: 13px;
+}
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.footer strong {
+  color: #fff;
+  font-family: 'Space Grotesk', sans-serif;
 }
 
 /* =========================================
