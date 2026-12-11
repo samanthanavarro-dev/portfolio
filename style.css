@@ -292,8 +292,8 @@ a {
 .tags span {
   background: #eaf3ff;
   color: #1269bd;
-  border-radius: 20px;
-  padding: 9px 20px;
+  border-radius: 40px;
+  padding: 17px 20px;
   font-size: 17px;
   font-weight: 600;
 }
